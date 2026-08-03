@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software or the data set, please cite the manuscript below
+  (preferred-citation). A repository DOI will be added on release.
+title: "SGW-TTS: Slope-Weighted Global Time-Temperature Superposition"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/MahdiTBT/sgw-tts"
+keywords:
+  - time-temperature superposition
+  - master curve
+  - viscoelasticity
+  - dynamic mechanical analysis
+  - Prony series
+  - relaxation spectrum
+  - benchmark
+authors:
+  - family-names: Tayyebati
+    given-names: Mahdi
+    email: matay@dtu.dk
+    affiliation: >-
+      Department of Civil and Mechanical Engineering,
+      Technical University of Denmark
+  - family-names: Engelhardt Simon
+    given-names: Jamie
+    affiliation: >-
+      Department of Wind and Energy Systems,
+      Technical University of Denmark
+  - family-names: Legarth
+    given-names: Brian Nyvang
+    affiliation: >-
+      Department of Civil and Mechanical Engineering,
+      Technical University of Denmark
+  - family-names: Berggreen
+    given-names: Christian
+    affiliation: >-
+      Department of Civil and Mechanical Engineering,
+      Technical University of Denmark
+preferred-citation:
+  type: article
+  title: >-
+    A Slope-Weighted Global Algorithm and an Eight-Method Benchmark for
+    Time-Temperature Superposition of Viscoelastic Materials
+  authors:
+    - family-names: Tayyebati
+      given-names: Mahdi
+    - family-names: Engelhardt Simon
+      given-names: Jamie
+    - family-names: Legarth
+      given-names: Brian Nyvang
+    - family-names: Berggreen
+      given-names: Christian
+  year: 2026
+  status: submitted
