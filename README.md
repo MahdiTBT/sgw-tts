@@ -280,10 +280,25 @@ If you use this code or the data set, please cite the manuscript:
 ```
 
 Machine-readable metadata is in [`CITATION.cff`](CITATION.cff) (GitHub's "Cite
-this repository" button). Method references for individual components are given
-in the docstrings of each module (Gergesova 2011 CFS; Cho 2008 / Maiti 2016 arc
-length; Savitzky–Golay 1964; Huber 1964; Barlow 1972 PAVA; Lawson–Hanson NNLS;
-Honerkamp–Weese 1989 spectrum; Storn–Price 1997 DE; Byrd 1995 L-BFGS-B).
+this repository" button).
+
+### Method references
+
+The algorithmic building blocks used across the package, also cited in the
+docstring of the module that implements each one:
+
+| Component | Reference | DOI |
+|---|---|---|
+| Closed-form shifting (CFS) | Gergesova, Zupančič, Saprunov & Emri, *The closed form t-T-P shifting (CFS) algorithm*, Journal of Rheology, 2011 | [10.1122/1.3503529](https://doi.org/10.1122/1.3503529) |
+| Minimum arc length (MAL) | Cho, Yeo & Jeon, *Geometric interpretation of linear viscoelasticity and time–temperature superposition*, AIP Conference Proceedings, 2008 | [10.1063/1.2964610](https://doi.org/10.1063/1.2964610) |
+| Minimum arc length (MAL) | Maiti, *A geometry-based approach to determining time–temperature superposition shifts in aging experiments*, Rheologica Acta, 2016 | [10.1007/s00397-015-0898-z](https://doi.org/10.1007/s00397-015-0898-z) |
+| Smoothing and derivatives | Savitzky & Golay, *Smoothing and differentiation of data by simplified least squares procedures*, Analytical Chemistry, 1964 | [10.1021/ac60214a047](https://doi.org/10.1021/ac60214a047) |
+| Robust (pseudo-Huber) loss | Huber, *Robust estimation of a location parameter*, The Annals of Mathematical Statistics, 1964 | [10.1214/aoms/1177703732](https://doi.org/10.1214/aoms/1177703732) |
+| Isotonic repair (PAVA) | Barlow, Bartholomew, Bremner & Brunk, *Statistical Inference under Order Restrictions*, Wiley, 1972 | — |
+| Non-negative least squares | Lawson & Hanson, *Solving Least Squares Problems*, SIAM, 1995 | [10.1137/1.9781611971217](https://doi.org/10.1137/1.9781611971217) |
+| Relaxation-spectrum comb | Honerkamp & Weese, *Determination of the relaxation spectrum by a regularization method*, Macromolecules, 1989 | [10.1021/ma00201a036](https://doi.org/10.1021/ma00201a036) |
+| Differential evolution | Storn & Price, *Differential Evolution — a simple and efficient heuristic for global optimization over continuous spaces*, Journal of Global Optimization, 1997 | [10.1023/A:1008202821328](https://doi.org/10.1023/A:1008202821328) |
+| L-BFGS-B optimiser | Byrd, Lu, Nocedal & Zhu, *A limited memory algorithm for bound constrained optimization*, SIAM Journal on Scientific Computing, 1995 | [10.1137/0916069](https://doi.org/10.1137/0916069) |
 
 ## License and authors
 
